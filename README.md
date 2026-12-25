@@ -4,7 +4,6 @@ Internet of Things (IFT4133) – Informatika
 ### Identitas mahasiswa
 - Nama:
 - NIM:
-- Kelas:
 - Tahun akademik:
 
 ### Langkah pengerjaan
