@@ -110,7 +110,7 @@ Presensi dihitung dari waktu Pull Request (PR) dibuka dan isian `PRESENSI.md` ya
 
 1. Perbarui `main`, lalu buat branch `laporan`.
 2. Isi bagian P14 pada `PRESENSI.md`: jumlah artikel yang sudah dipilih, satu temuan menarik, dan satu kendala.
-3. Isi matriks literatur untuk minimal 3 artikel.
+3. Isi matriks literatur untuk minimal 4 artikel.
 4. Commit, push, lalu buka PR ke `main` berjudul `Mini-SLR IoT - NIM - Nama`.
 
 PR kedua dipakai sampai pengumpulan. Panduan langkah demi langkah ada di `docs/panduan-git-dasar.md`. Lanjutkan pekerjaan di branch `laporan` dan jangan melakukan merge sebelum dinilai.

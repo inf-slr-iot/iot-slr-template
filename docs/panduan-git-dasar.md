@@ -75,7 +75,7 @@ git pull
 git switch -c laporan
 ```
 
-Isi bagian P14 di `PRESENSI.md` dan matriks literatur untuk minimal 3 artikel, lalu jalankan:
+Isi bagian P14 di `PRESENSI.md` dan matriks literatur untuk minimal 4 artikel, lalu jalankan:
 
 ```bash
 git add PRESENSI.md literature/literature-matrix.csv
