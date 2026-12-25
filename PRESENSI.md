@@ -22,6 +22,6 @@ Diisi pada branch `laporan`. Biarkan kosong saat presensi pertemuan ke-13.
 2. Satu temuan menarik dan artikel sumbernya:
 3. Satu kendala yang saya hadapi:
 
-- [ ] Matriks literatur sudah terisi untuk minimal 3 artikel.
+- [ ] Matriks literatur sudah terisi untuk minimal 4 artikel.
 
 <!-- Ganti [ ] menjadi [x] untuk mencentang. -->
