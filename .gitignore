@@ -1,0 +1,17 @@
+# Temporary/editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+~$*
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+
+# PDF artikel ilmiah tidak boleh diunggah (hak cipta).
+# PDF laporan di folder report/ tetap ikut tersimpan.
+*.pdf
+!report/*.pdf
