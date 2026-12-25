@@ -10,7 +10,7 @@
 - [ ] Matriks literatur terisi untuk minimal 4 artikel
 
 ### Daftar periksa akhir (PR kedua, dicentang saat laporan selesai)
-- [ ] Minimal 5 artikel jurnal/prosiding, dan saya sudah membaca artikel aslinya
+- [ ] Minimal 4 artikel jurnal/prosiding, dan saya sudah membaca artikel aslinya
 - [ ] Setiap DOI/URL sudah dibuka dan sesuai dengan artikelnya
 - [ ] Log pencarian, rekap seleksi, dan matriks literatur terisi
 - [ ] Laporan memuat tabel ringkasan, menjawab 2 RQ, dan membahas relevansi dengan proyek

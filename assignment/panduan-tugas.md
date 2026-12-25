@@ -2,7 +2,7 @@
 
 **TinyML dan Edge AI pada IoT: Penerapan, Optimasi, dan Tantangan**
 
-Setiap mahasiswa menyusun laporan Mini Systematic Literature Review (Mini-SLR) sepanjang 3–5 halaman dari minimal 5 artikel ilmiah. Tugas dikerjakan secara individu melalui GitHub.
+Setiap mahasiswa menyusun laporan Mini Systematic Literature Review (Mini-SLR) sepanjang 3–5 halaman dari minimal 4 artikel ilmiah. Tugas dikerjakan secara individu melalui GitHub.
 
 | Keterangan | Isi |
 | --- | --- |
@@ -45,10 +45,10 @@ Pilihan RQ ditulis di `PRESENSI.md`. Pilihan boleh diganti sampai presensi perte
 
 ## D. Ketentuan Literatur
 
-1. Gunakan minimal 5 artikel jurnal atau prosiding konferensi, diutamakan terbitan 2022–2026.
+1. Gunakan minimal 4 artikel jurnal atau prosiding konferensi, diutamakan terbitan 2022–2026.
 2. Cari melalui IEEE Xplore, ACM Digital Library, ScienceDirect, SpringerLink, atau Google Scholar.
 3. Setiap artikel harus relevan dengan minimal satu RQ yang dipilih.
-4. Dokumentasi teknis dan situs resmi boleh menjadi pendukung, tetapi tidak dihitung dalam 5 artikel.
+4. Dokumentasi teknis dan situs resmi boleh menjadi pendukung, tetapi tidak dihitung dalam 4 artikel.
 5. Baca artikel aslinya, lalu cantumkan DOI atau URL yang dapat diverifikasi.
 6. Jangan mengunggah PDF artikel orang lain ke GitHub karena dilindungi hak cipta.
 

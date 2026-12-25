@@ -43,7 +43,7 @@ Lakukan commit dan push di setiap tahap, bukan sekaligus di akhir.
 
 ### Ketentuan penting
 - Pilih **2 dari 4 RQ** yang tersedia di panduan tugas.
-- Tugas individu; minimal 5 artikel jurnal/prosiding ilmiah; utamakan publikasi 2022–2026.
+- Tugas individu; minimal 4 artikel jurnal/prosiding ilmiah; utamakan publikasi 2022–2026.
 - Verifikasi seluruh referensi, DOI, kutipan, dan temuan pada artikel asli.
 - **Jangan unggah PDF artikel orang lain.** Cantumkan DOI atau URL saja, karena artikel dilindungi hak cipta.
 - Jangan unggah kata sandi, token, atau informasi rahasia.
