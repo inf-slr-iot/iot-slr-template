@@ -4,7 +4,6 @@ Isi setelah membaca `README.md` dan `assignment/panduan-tugas.md`. Gunakan kalim
 
 - Nama:
 - NIM:
-- Kelas:
 - Username GitHub:
 
 ## Pertemuan ke-13 (batas Selasa, 29 Desember 2026, 23.59 WIB)
