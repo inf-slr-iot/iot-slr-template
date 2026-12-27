@@ -9,7 +9,7 @@ Setiap mahasiswa menyusun laporan Mini Systematic Literature Review (Mini-SLR) s
 | Mata kuliah | Internet of Things (IFT4133) |
 | Program studi | Informatika |
 | Bentuk tugas | Individu |
-| Presensi pertemuan ke-13 | Selasa, 29 Desember 2026, pukul 23.59 WIB |
+| Presensi pertemuan ke-13 | Rabu, 30 Desember 2026, pukul 23.59 WIB |
 | Presensi pertemuan ke-14 | Selasa, 5 Januari 2027, pukul 23.59 WIB |
 | Batas pengumpulan | Selasa, 12 Januari 2027, pukul 23.59 WIB |
 | Batas menjawab pertanyaan | Selasa, 19 Januari 2027, pukul 23.59 WIB |
@@ -97,7 +97,7 @@ Presensi dihitung dari waktu Pull Request (PR) dibuka dan isian `PRESENSI.md` ya
 
 ### Pertemuan ke-13
 
-**Batas: Selasa, 29 Desember 2026, pukul 23.59 WIB**
+**Batas: Rabu, 30 Desember 2026, pukul 23.59 WIB**
 
 1. Buat branch `presensi-p13`.
 2. Isi bagian P13 pada `PRESENSI.md`: 2 RQ pilihan, alasannya, dan 2 kata kunci.

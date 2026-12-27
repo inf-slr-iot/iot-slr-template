@@ -24,7 +24,7 @@ Internet of Things (IFT4133) – Informatika
 
 | Kegiatan | Batas (23.59 WIB) |
 |---|---|
-| Presensi P13 | Selasa, 29 Desember 2026 |
+| Presensi P13 | Rabu, 30 Desember 2026 |
 | Presensi P14 | Selasa, 5 Januari 2027 |
 | Pengumpulan laporan | Selasa, 12 Januari 2027 |
 | Menjawab pertanyaan | Selasa, 19 Januari 2027 |
