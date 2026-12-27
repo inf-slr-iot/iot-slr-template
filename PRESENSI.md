@@ -6,7 +6,7 @@ Isi setelah membaca `README.md` dan `assignment/panduan-tugas.md`. Gunakan kalim
 - NIM:
 - Username GitHub:
 
-## Pertemuan ke-13 (batas Selasa, 29 Desember 2026, 23.59 WIB)
+## Pertemuan ke-13 (batas Selasa, 30 Desember 2026, 23.59 WIB)
 Diisi pada branch `presensi-p13`.
 
 1. Dua RQ yang saya pilih dan alasannya (2–3 kalimat):
