@@ -1,18 +1,27 @@
-# Presensi Pertemuan ke-13 dan ke-14
+## P13 – Presensi Pertemuan ke-13
 
-Isi setelah membaca `README.md` dan `assignment/panduan-tugas.md`. Gunakan kalimat sendiri, dan isi di repository masing-masing.
+**Identitas Mahasiswa**
+- Nama: ROSALIA NINGSI FEU USKENAT
+- NIM: 231057019
+- Username GitHub: NingsiUskenat
 
-- Nama:
-- NIM:
-- Username GitHub:
+**1. Dua Research Question (RQ) yang dipilih:**
 
-## Pertemuan ke-13 (batas Rabu, 30 Desember 2026, 23.59 WIB)
-Diisi pada branch `presensi-p13`.
+- RQ 1: Penerapan TinyML pada perangkat Internet of Things (IoT).
+- RQ 2: Penerapan Edge AI dalam meningkatkan efisiensi pemrosesan data pada sistem IoT.
 
-1. Dua RQ yang saya pilih dan alasannya (2–3 kalimat):
-2. Dua kata kunci yang akan saya coba pertama kali:
+**2. Alasan memilih kedua RQ tersebut:**
 
-- [ ] Saya sudah membaca README, panduan tugas, dan rubrik, serta mengisi presensi ini sendiri.
+Saya memilih kedua topik tersebut karena ingin memahami bagaimana teknologi TinyML dan Edge AI dapat diterapkan pada perangkat IoT. Selain itu, saya ingin mengetahui bagaimana pemrosesan data secara langsung pada perangkat dapat mengurangi ketergantungan terhadap Cloud serta meningkatkan efisiensi sistem IoT.
+
+**3. Dua kata kunci pencarian awal:**
+
+- TinyML applications in Internet of Things.
+- Edge AI for IoT devices.
+
+**4. Pernyataan:**
+
+Saya telah membaca panduan tugas dan rubrik penilaian serta memahami ketentuan pengerjaan Mini-SLR secara individu.
 
 ## Pertemuan ke-14 (batas Selasa, 5 Januari 2027, 23.59 WIB)
 Diisi pada branch `laporan`. Biarkan kosong saat presensi pertemuan ke-13.
