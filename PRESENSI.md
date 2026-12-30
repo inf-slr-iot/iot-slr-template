@@ -2,9 +2,9 @@
 
 Isi setelah membaca `README.md` dan `assignment/panduan-tugas.md`. Gunakan kalimat sendiri, dan isi di repository masing-masing.
 
-- Nama:
-- NIM:
-- Username GitHub:
+- Nama: Hudzaifah
+- NIM: 241057022
+- Username GitHub: zayytmoyaa
 
 ## Pertemuan ke-13 (batas Rabu, 30 Desember 2026, 23.59 WIB)
 Diisi pada branch `presensi-p13`.
